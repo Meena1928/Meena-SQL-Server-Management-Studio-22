@@ -60,3 +60,4 @@ JOIN Dim_Customer C
 JOIN Dim_Product P
     ON F.Product_ID = P.Product_ID;
 
+
